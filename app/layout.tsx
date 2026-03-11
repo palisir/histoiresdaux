@@ -1,10 +1,13 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Merriweather } from "next/font/google";
 import Header from "./Header";
 import Sidebar from "./Sidebar";
 import Footer from "./Footer";
 
 import "./css/style.css";
+
+const umamiWebsiteId = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
 
 const merriweather = Merriweather({
   style: ["normal", "italic"],
@@ -25,6 +28,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      {umamiWebsiteId && (
+        <Script
+          src="https://cloud.umami.is/script.js"
+          data-website-id={umamiWebsiteId}
+          strategy="beforeInteractive"
+        />
+      )}
       <body className={bodyClasses}>
         <div id="page" className="site">
           <div className="site-inner">
