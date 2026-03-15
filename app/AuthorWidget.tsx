@@ -1,5 +1,5 @@
 import Image from "next/image";
-import auteure from "./images/auteure.jpg";
+import auteure from "./images/christine-daux.jpg";
 import Link from "next/link";
 
 const AuthorWidget = () => {
@@ -19,10 +19,19 @@ const AuthorWidget = () => {
         />
         <div className="auteure-resume">
           <div className="auteure-resume-content">
-            Christine Daux partage sa vie entre l&rsquo;Alsace et les Vosges
-            d&rsquo;où est originaire sa branche maternelle. Psychologue
-            clinicienne de formation elle exerce comme psychologue du travail à
-            Strasbourg où elle vit depuis plus de 30 ans.{" "}
+            J&rsquo;ai une vie que l&rsquo;on pourrait dire de tabouret !
+            J&rsquo;ai un pied &agrave; Strasbourg o&ugrave; j&rsquo;ai
+            &eacute;tudi&eacute;, travaill&eacute;, comme psychologue, me suis
+            mari&eacute;e et y ai eu mes enfants. J&rsquo;ai un deuxi&egrave;me
+            pied dans les Vosges o&ugrave; j&rsquo;ai v&eacute;cu et o&ugrave; je
+            retourne souvent car c&rsquo;est l&agrave; que sont plant&eacute;es
+            mes racines maternelles et un troisi&egrave;me dans la vall&eacute;e
+            de la Bruche o&ugrave; j&rsquo;ai mon nid de verdure. Aujourd&rsquo;hui
+            retrait&eacute;e de mes fonctions de psychologue, je reste active
+            dans le domaine de la formation et de l&rsquo;&eacute;criture. Quand
+            je n&rsquo;&eacute;cris pas moi-m&ecirc;me, j&rsquo;aime embarquer des
+            publics de toutes origines dans les joies de l&rsquo;&eacute;criture
+            partag&eacute;e.
           </div>
           <p>
             <Link className="auteure-readmore" href="/a-propos/">
